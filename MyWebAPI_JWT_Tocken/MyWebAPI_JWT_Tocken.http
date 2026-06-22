@@ -1,0 +1,6 @@
+@MyWebAPI_JWT_Tocken_HostAddress = http://localhost:5216
+
+GET {{MyWebAPI_JWT_Tocken_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
